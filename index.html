@@ -141,7 +141,7 @@ btns.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
 items.forEach(function(d){d.hidden=b.dataset.r!=='all'&&d.dataset.r!==b.dataset.r});
 });
 
-var CONTACT_EMAIL='offeical.16@gmail.com'; // TODO: set your real address
+var CONTACT_EMAIL='offeical.16@gmail.com';
 document.querySelectorAll('[data-mail]').forEach(function(a){a.href='mailto:'+CONTACT_EMAIL;a.textContent=CONTACT_EMAIL});
 document.getElementById('y').textContent=new Date().getFullYear();
 document.getElementById('f').addEventListener('submit',function(ev){
